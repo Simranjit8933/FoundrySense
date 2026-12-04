@@ -312,7 +312,7 @@ export default function App() {
                 </p>
                 <div className="mt-2 flex items-baseline gap-2">
                   <span className="text-5xl font-extrabold text-white">
-                    {activeHeat?.detected_sec ?? data.summary_totals.avg_sec_kwh_per_t}
+                    {holdDone ? activeHeat?.detected_sec : '…'}
                   </span>
                   <span className="text-sm text-slate-400">kWh/t</span>
                 </div>
