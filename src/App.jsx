@@ -365,7 +365,7 @@ export default function App() {
                     >
                       {actedIds[syncedAlert.heat_id]
                         ? lang === 'hi' ? 'पूरा हुआ ✓' : 'Action Logged ✓'
-                        : lang === 'hi' ? 'अभी करें (TAP / CLOSE)' : 'Acknowledge Action'}
+                        : lang === 'hi' ? 'पुष्टि करें' : 'Acknowledge Action'}
                     </button>
                   </div>
                 ) : (
